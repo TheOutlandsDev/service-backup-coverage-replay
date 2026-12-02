@@ -1,0 +1,10 @@
+{
+  "schema_version": 1,
+  "fixture_id": "fictional-backup-coverage-v1",
+  "synthetic_fixture": true,
+  "receipts": [
+    {"service_id": "queue-demo", "backup_target": "other-archive", "status": "success", "bytes_written": 512},
+    {"service_id": "status-demo", "backup_target": "status-archive", "status": "success", "bytes_written": 0},
+    {"service_id": "catalog-demo", "backup_target": "catalog-archive", "status": "success", "bytes_written": 4096}
+  ]
+}

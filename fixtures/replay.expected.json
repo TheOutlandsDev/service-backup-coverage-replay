@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "fixture_id": "fictional-backup-coverage-v1",
+  "synthetic_fixture": true,
+  "counts": {
+    "backup_recorded": 1,
+    "unverified": 1,
+    "target_mismatch": 1,
+    "empty_backup": 1,
+    "backup_failed": 0
+  },
+  "services": [
+    {
+      "service_id": "catalog-demo",
+      "expected_target": "catalog-archive",
+      "reported_target": "catalog-archive",
+      "reported_bytes": 4096,
+      "receipt_status": "success",
+      "outcome": "backup_recorded"
+    },
+    {
+      "service_id": "notes-demo",
+      "expected_target": "notes-archive",
+      "reported_target": null,
+      "reported_bytes": null,
+      "receipt_status": null,
+      "outcome": "unverified"
+    },
+    {
+      "service_id": "queue-demo",
+      "expected_target": "queue-archive",
+      "reported_target": "other-archive",
+      "reported_bytes": 512,
+      "receipt_status": "success",
+      "outcome": "target_mismatch"
+    },
+    {
+      "service_id": "status-demo",
+      "expected_target": "status-archive",
+      "reported_target": "status-archive",
+      "reported_bytes": 0,
+      "receipt_status": "success",
+      "outcome": "empty_backup"
+    }
+  ]
+}

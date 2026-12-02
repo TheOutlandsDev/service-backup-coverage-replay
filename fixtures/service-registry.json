@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "fixture_id": "fictional-backup-coverage-v1",
+  "synthetic_fixture": true,
+  "services": [
+    {"service_id": "catalog-demo", "backup_target": "catalog-archive"},
+    {"service_id": "notes-demo", "backup_target": "notes-archive"},
+    {"service_id": "queue-demo", "backup_target": "queue-archive"},
+    {"service_id": "status-demo", "backup_target": "status-archive"}
+  ]
+}
